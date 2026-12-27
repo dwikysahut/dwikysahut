@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Dwiky Satria Hutomo
+# 👋 Hi, I'm Dwiky
 
 🚀 Full Stack Developer | Cloud & DevOps Enthusiast
 🤖 AI/LLM Engineer | Open Source Contributor | IT Mentor & Instructor
